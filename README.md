@@ -1,5 +1,4 @@
 # Heart Disease Classification
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/Sagar387/Heart_disease_Classification)
 
 This repository contains a Jupyter Notebook that walks through a complete machine learning project to predict the presence of heart disease in patients based on a set of medical attributes. The project uses the Cleveland Heart Disease dataset from the UCI Machine Learning Repository.
 
